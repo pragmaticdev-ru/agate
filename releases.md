@@ -2,7 +2,8 @@
 
 | Version | Tag | Published | Latest |
 |---|---|---|---|
-| Agate 0.7.132 (Windows x64, Linux x64) | v0.7.132 | 2026-12-23T08:52:21Z | yes |
+| Agate 0.7.133 (Windows x64, Linux x64) | v0.7.133 | 2026-12-23T13:17:10Z | yes |
+| Agate 0.7.132 (Windows x64, Linux x64) | v0.7.132 | 2026-12-23T08:52:21Z |  |
 | Agate 0.7.130 (Windows x64, Linux x64) | v0.7.130 | 2026-12-13T19:00:23Z |  |
 | Agate 0.7.129 (Windows x64, Linux x64) | v0.7.129 | 2026-11-22T13:52:24Z |  |
 | Agate 0.7.128 (Windows x64, Linux x64) | v0.7.128 | 2026-11-21T06:41:04Z |  |
